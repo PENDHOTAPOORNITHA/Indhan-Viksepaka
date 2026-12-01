@@ -63,22 +63,19 @@ Indhan Viksepaka explores a sensor-based monitoring approach that combines weigh
 
 ```mermaid
 flowchart TD
-    A[Weight Applied to Load Cell] --> B[Load Cell Sensor]
-    B --> C[HX711 Amplifier]
-    C --> D[Arduino Uno]
-
-    D --> E[Weight Data Processing]
-    E --> F[LCD Display]
-    E --> G[Serial Monitor]
-    E --> H{Weight Greater Than Zero?}
-
-    H -->|Yes| I[SIM800L GSM Module]
-    I --> J[SMS Notification]
-    H -->|No| K[Continue Monitoring]
-
-    J --> K
-    K --> D
+    A[Load Cell Sensor] --> B[HX711 Amplifier]
+    B --> C[Arduino Uno]
+    C --> D[Weight Data Processing]
+    D --> E[LCD Display]
+    D --> F[Serial Monitor]
+    D --> G{Positive Weight Detected?}
+    G -->|Yes| H[SIM800L GSM Module]
+    H --> I[SMS Notification]
+    G -->|No| J[Continue Monitoring]
+    I --> J
+    J --> A
 ```
+
 
 ## Hardware Components
 
