@@ -176,7 +176,7 @@ The calibration factor is specific to the original firmware and must be verified
 
 ## Repository Structure
 
-```text
+```
 Indhan-Viksepaka/
 │
 ├── README.md
@@ -190,7 +190,9 @@ Indhan-Viksepaka/
 │   └── pin-connections.md
 │
 └── assets/
-    └── prototype.jpg
+    ├── img 1.jpeg
+    ├── img 2.png
+    └── img 3.jpeg
 ```
 
 ## Getting Started
