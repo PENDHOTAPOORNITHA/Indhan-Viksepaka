@@ -20,11 +20,17 @@ By combining embedded systems, sensor technology, and cellular communication, In
 ## Hardware Prototype
 
 <p align="center">
-  <img src="assets/prototype.jpg" width="600" alt="Indhan Viksepaka hardware prototype">
+  <img src="assets/img1.jpg" width="48%" alt="Prototype View 1">
+  <img src="assets/img2.jpg" width="48%" alt="Prototype View 2">
 </p>
 
 <p align="center">
-  <i>Physical prototype demonstrating weight measurement, LCD visualization, and GSM communication.</i>
+  <img src="assets/img3.jpg" width="48%" alt="Prototype View 3">
+  <img src="assets/img4.jpg" width="48%" alt="Prototype View 4">
+</p>
+
+<p align="center">
+  <i>Physical prototype and hardware implementation of Indhan Viksepaka.</i>
 </p>
 
 ## Problem Statement
