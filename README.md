@@ -24,13 +24,14 @@ By combining embedded systems, sensor technology, and cellular communication, In
 </p>
 
 <p align="center">
-  <img src="assets/img%202.png" width="48%" alt="Prototype View 2">
+  <img src="https://raw.githubusercontent.com/PENDHOTAPOORNITHA/Indhan-Viksepaka/main/assets/img%202.png" width="48%" alt="Prototype View 2">
   <img src="assets/img%203.jpeg" width="48%" alt="Prototype View 3">
 </p>
 
 <p align="center">
   <i>Physical prototype and hardware implementation of Indhan Viksepaka.</i>
 </p>
+
 
 
 ## Problem Statement
