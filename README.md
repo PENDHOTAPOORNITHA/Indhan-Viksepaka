@@ -20,13 +20,13 @@ By combining embedded systems, sensor technology, and cellular communication, In
 ## Hardware Prototype
 
 <p align="center">
-  <img src="assets/img1.jpg" width="48%" alt="Prototype View 1">
-  <img src="assets/img2.jpg" width="48%" alt="Prototype View 2">
+  <img src="assets/img%201.jpg" width="48%" alt="Prototype View 1">
+  <img src="assets/img%202.jpg" width="48%" alt="Prototype View 2">
 </p>
 
 <p align="center">
-  <img src="assets/img3.jpg" width="48%" alt="Prototype View 3">
-  <img src="assets/img4.jpg" width="48%" alt="Prototype View 4">
+  <img src="assets/img%203.jpg" width="48%" alt="Prototype View 3">
+  <img src="assets/igm%204.jpg" width="48%" alt="Prototype View 4">
 </p>
 
 <p align="center">
